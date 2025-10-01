@@ -1,0 +1,11 @@
+# what are we making?
+-Minimal HTML/JS site
+-that has the following buttons which map to the solidity smart contract:
+    -connect
+    -buy coffee
+        -button to buy coffee
+        -call a function on a smart contract
+        -have a test blockchain that we can call
+    -get balance
+    -withdraw
+    -Typescript
